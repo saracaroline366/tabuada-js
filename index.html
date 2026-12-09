@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabuada Interativa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center p-4">
+  <div class="bg-slate-800 p-8 rounded-xl shadow-lg w-full max-w-md border border-slate-700">
+    <h1 class="text-2xl font-bold text-center text-sky-400 mb-6">Gerador de Tabuada</h1>
+    <div class="flex gap-3 mb-6">
+      <input type="number" id="numero-input" placeholder="Digite um número..." class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:outline-none focus:border-sky-400">
+      <button id="btn-gerar" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold px-5 py-2 rounded-lg transition cursor-pointer">Gerar</button>
+    </div>
+    <div id="resultado" class="bg-slate-900/60 rounded-lg p-4 border border-slate-700 hidden">
+      <h2 id="titulo-tabuada" class="text-lg font-semibold text-sky-300 mb-3 text-center"></h2>
+      <ul id="lista-tabuada" class="space-y-2 text-center font-mono text-slate-200"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
